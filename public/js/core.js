@@ -19,6 +19,7 @@ const S = () => state.meta?.settings || {};
 const can = perm => !!state.user && (state.user.perms || []).some(p => p === '*' || p === perm);
 
 async function api(path, opts = {}) {
+  if (typeof DEMO !== 'undefined' && DEMO) return demoApi(path, opts); // GitHub Pages: API dentro del navegador
   const res = await fetch('/api' + path, {
     method: opts.method || 'GET',
     headers: { 'Content-Type': 'application/json', ...(state.token ? { Authorization: 'Bearer ' + state.token } : {}) },

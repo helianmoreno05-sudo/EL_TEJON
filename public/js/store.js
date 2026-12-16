@@ -112,7 +112,7 @@ async function viewProduct(id) {
   let color = p.colors.find(c => p.sizes.some(s => p.variants[vkey(c.name, s)] > 0)) || p.colors[0], size = null, qty = 1, imgIdx = 0;
   const off = p.old_price && p.old_price > p.price ? Math.round((1 - p.price / p.old_price) * 100) : 0;
   const related = (await api('/products?category=' + encodeURIComponent(p.category))).filter(x => x.id !== p.id).slice(0, 4);
-  const shareUrl = `${location.origin}/p/${p.id}`;
+  const shareUrl = DEMO ? `${location.origin}${location.pathname}#/producto/${p.id}` : `${location.origin}/p/${p.id}`;
   const avail = (c, s) => p.variants[vkey(c.name, s)] || 0;
   app.innerHTML = `<div class="wrap pdp">
     <div class="gallery"><div class="pdp-img" id="pimg"></div><div class="thumbs" id="thumbs"></div><p class="note" style="text-align:center;margin-top:6px">🔍 Pasa el mouse sobre la foto para ampliar</p></div>

@@ -33,6 +33,7 @@ $('#menuBtn').onclick = () => $('#nav').classList.toggle('open');
 window.addEventListener('hashchange', router);
 
 (async function init() {
+  if (DEMO) demoBar();
   if (state.token) {
     try { state.user = (await api('/auth/me')).user; await syncWish(); } catch { state.token = null; store.set('tj2_token', null); }
   }

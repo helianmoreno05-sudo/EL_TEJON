@@ -4,6 +4,11 @@ Tienda en línea de EL TEJÓN (Sogamoso, Boyacá). Precios en pesos colombianos.
 
 Hecha con HTML, CSS y JavaScript, más un servidor en Node.js con base de datos SQLite. No hay que instalar paquetes.
 
+## Demo en línea
+https://helianmoreno05-sudo.github.io/EL_TEJON/
+
+En GitHub Pages no hay servidor, así que la tienda corre en **modo demostración**: todo funciona dentro del navegador y los cambios se guardan solo en el equipo de quien la abre. La barra amarilla de arriba tiene botones para entrar como admin o como cliente y para reiniciar la demo. El código de este modo está en `public/js/demo.js`.
+
 ## Cómo correrla
 Requiere Node.js 22.5 o superior.
 

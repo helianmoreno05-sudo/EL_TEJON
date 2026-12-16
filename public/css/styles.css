@@ -427,3 +427,11 @@ body.in-admin .wa-float{display:none}
 .cat-img{display:grid;place-items:center;aspect-ratio:1;border-radius:10px;overflow:hidden;margin-bottom:10px}
 .cat-img img.photo{width:100%;height:100%;object-fit:cover}
 .cat-img svg{width:70%;height:70%;margin:0}
+
+/* ---------- Modo demostración (GitHub Pages) ---------- */
+#demoBar{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;background:#ffd23f;color:#121212;padding:8px 14px;font-size:13px;border-bottom:3px solid #121212;position:relative;z-index:60}
+#demoBar b{font-family:Anton,Impact,sans-serif;letter-spacing:1px}
+#demoBar button{background:#121212;color:#fff;border:0;border-radius:999px;padding:6px 14px;font-weight:700;font-size:12px;cursor:pointer}
+#demoBar button:hover{background:#ff5a1f}
+#demoBar button[data-demo=reset]{background:transparent;color:#121212;border:2px solid #121212}
+@media (max-width:640px){#demoBar .demo-txt{display:none}}
