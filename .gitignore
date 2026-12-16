@@ -1,0 +1,12 @@
+# Base de datos (pedidos, clientes y contraseñas cifradas): no se sube
+data/
+# Cuentas iniciales con contraseñas: no se sube
+seed-users.json
+# Fotos subidas desde el panel
+public/uploads/*
+!public/uploads/.gitkeep
+# Varios
+node_modules/
+.claude/
+.env
+*.log

@@ -1,0 +1,3 @@
+[
+  { "name": "Administrador", "email": "admin@tu-tienda.com", "password": "pon-aqui-una-contraseña-segura", "role": "admin" }
+]

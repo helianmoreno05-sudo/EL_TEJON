@@ -1,0 +1,8 @@
+{
+  "name": "el-tejon-2",
+  "version": "2.0.0",
+  "description": "Tienda de ropa EL TEJÓN",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=22.5" }
+}

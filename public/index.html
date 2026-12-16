@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EL TEJÓN · Ropa con garra</title>
+  <meta name="description" content="EL TEJÓN: playeras, sudaderas, jeans, chamarras y accesorios con garra. Envío gratis desde $350.000 y 30 días para cambios.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="EL TEJÓN · Ropa con garra">
+  <meta property="og:description" content="Playeras, sudaderas, jeans y más. Envío gratis desde $350.000.">
+  <meta property="og:image" content="/img/playera-negra.jpg">
+  <meta name="theme-color" content="#121212">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" href="/img/logo.jpg">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="topbar" id="topbar">🚚 ENVÍO GRATIS en compras desde $350.000 · Cambios y devoluciones 30 días · Pago seguro</div>
+  <header class="header">
+    <div class="wrap header-in">
+      <a href="#/" class="logo"><span class="logo-mark"></span>EL TEJÓN</a>
+      <nav class="nav" id="nav">
+        <a href="#/">Inicio</a>
+        <a href="#/catalogo">Catálogo</a>
+        <a href="#/catalogo?gender=Mujer">Mujer</a>
+        <a href="#/catalogo?gender=Hombre">Hombre</a>
+        <a href="#/catalogo?sale=1" class="hot">Ofertas</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search" id="searchForm"><input id="searchInput" type="search" placeholder="Buscar ropa..." aria-label="Buscar"><button aria-label="Buscar">🔍</button></form>
+        <a href="#/favoritos" class="icon-btn" title="Favoritos">❤️<span class="badge badge-dark" id="wishCount">0</span></a>
+        <a href="#/login" class="icon-btn" id="userBtn" title="Mi cuenta">👤<span id="userLabel">Entrar</span></a>
+        <a href="#/carrito" class="icon-btn cart-btn" title="Carrito">🛒<span class="badge" id="cartCount">0</span></a>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Menú">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="app"></main>
+
+  <footer class="footer">
+    <div class="wrap footer-grid">
+      <div>
+        <div class="logo logo-light"><span class="logo-mark"></span>EL TEJÓN</div>
+        <p>Ropa con garra, hecha para durar. Diseño mexicano, actitud salvaje.</p>
+        <div class="socials" id="socials"></div>
+      </div>
+      <div><h4>Comprar</h4><a href="#/catalogo">Catálogo</a><a href="#/catalogo?sale=1">Ofertas</a><a href="#/guia-tallas">Guía de tallas</a><a href="#/favoritos">Favoritos</a></div>
+      <div><h4>Ayuda</h4><a href="#/ayuda">Envíos y devoluciones</a><a href="#/ayuda">Métodos de pago</a><a href="#/cuenta">Mis pedidos</a><a href="#" id="footWa">WhatsApp</a></div>
+      <div><h4>Pagos aceptados</h4><div class="pay-logos"><span>VISA</span><span>MC</span><span>AMEX</span><span>PayPal</span><span>Mercado Pago</span><span>OXXO</span><span>SPEI</span></div></div>
+    </div>
+    <div class="wrap copy">© 2026 EL TEJÓN · Ropa con garra</div>
+  </footer>
+
+  <a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" title="Escríbenos por WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.8 1.2 1.2-3.7-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.3 10 10.1 5.3 16 5.3S26.7 10 26.7 15.8 21.9 26.4 16 26.4zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5-.3-.2-.6-.4z"/></svg>
+  </a>
+  <div class="modal" id="modal" hidden><div class="modal-box"><button class="modal-x" data-close aria-label="Cerrar">✕</button><div id="modalBody"></div></div></div>
+  <div class="toast" id="toast"></div>
+  <script src="/js/core.js"></script>
+  <script src="/js/store.js"></script>
+  <script src="/js/account.js"></script>
+  <script src="/js/admin.js"></script>
+  <script src="/js/main.js"></script>
+</body>
+</html>

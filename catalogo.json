@@ -1,0 +1,343 @@
+{
+  "settings": {
+    "topbar": "🚚 ENVÍO GRATIS en compras desde $350.000 · Cambios y devoluciones 30 días · Pago seguro",
+    "hero_line1": "Viste con",
+    "hero_word1": "garra.",
+    "hero_line2": "Vive",
+    "hero_word2": "salvaje.",
+    "hero_sub": "Playeras, conjuntos y pantalones con el tejón. Básicos que aguantan todo, en tallas S a XL.",
+    "hero_img1": "/img/conjunto-franjas-negro.jpg",
+    "hero_img2": "/img/playera-cafe.jpg",
+    "hero_tag": "NUEVO DROP 🔥",
+    "marquee": "NUEVA COLECCIÓN, ROPA CON GARRA, ENVÍO GRATIS +$350.000, PLAYERAS · CONJUNTOS · PANTALONES",
+    "whatsapp": "573204154049",
+    "whatsapp_msg": "¡Hola EL TEJÓN! Quiero información sobre su ropa 🦡",
+    "shipping_cost": "12000",
+    "free_from": "350000",
+    "instagram": "",
+    "facebook": "",
+    "store_email": ""
+  },
+  "coupons": [
+    {
+      "code": "TEJON10",
+      "type": "percent",
+      "value": 10,
+      "min_total": 0,
+      "max_uses": 0,
+      "expires": "",
+      "active": 1
+    },
+    {
+      "code": "BIENVENIDA15",
+      "type": "fixed",
+      "value": 15000,
+      "min_total": 150000,
+      "max_uses": 0,
+      "expires": "",
+      "active": 1
+    }
+  ],
+  "products": [
+    {
+      "name": "Playera Tejón Clásica",
+      "description": "Playera de manga corta, cuello redondo y corte regular, con el tejón en el pecho. Un básico que combina con todo.",
+      "category": "Playeras",
+      "gender": "Unisex",
+      "type": "camiseta",
+      "price": 80000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#151515",
+          "image": "/img/playera-negra.jpg"
+        },
+        {
+          "name": "Blanco",
+          "hex": "#f4f4f0",
+          "image": "/img/playera-blanca.jpg"
+        },
+        {
+          "name": "Café",
+          "hex": "#6e5641",
+          "image": "/img/playera-cafe.jpg"
+        },
+        {
+          "name": "Arena",
+          "hex": "#c9a184",
+          "image": "/img/playera-arena.jpg"
+        },
+        {
+          "name": "Gris topo",
+          "hex": "#7b6e70",
+          "image": "/img/playera-gris-topo.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Negro|S": 1,
+        "Negro|M": 1,
+        "Negro|L": 1,
+        "Negro|XL": 1,
+        "Blanco|S": 1,
+        "Blanco|M": 1,
+        "Blanco|L": 1,
+        "Blanco|XL": 1,
+        "Café|S": 1,
+        "Café|M": 1,
+        "Café|L": 1,
+        "Café|XL": 1,
+        "Arena|S": 1,
+        "Arena|M": 1,
+        "Arena|L": 1,
+        "Arena|XL": 1,
+        "Gris topo|S": 1,
+        "Gris topo|M": 1,
+        "Gris topo|L": 1,
+        "Gris topo|XL": 1
+      }
+    },
+    {
+      "name": "Conjunto Madriguera Verde",
+      "description": "Conjunto de sudadera con capucha y bolsa canguro, más jogger con puños elásticos y cordón. El tejón va en el pecho y en la pierna.",
+      "category": "Conjuntos",
+      "gender": "Unisex",
+      "type": "sudadera",
+      "price": 150000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Verde bosque",
+          "hex": "#1f5e3a",
+          "image": "/img/conjunto-verde.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Verde bosque|S": 1,
+        "Verde bosque|M": 1,
+        "Verde bosque|L": 1,
+        "Verde bosque|XL": 1
+      }
+    },
+    {
+      "name": "Conjunto Deportivo Franjas",
+      "description": "Conjunto de sudadera con cierre completo y capucha, más pants a juego. Ambos con franjas blancas en los costados y el tejón bordado.",
+      "category": "Conjuntos",
+      "gender": "Hombre",
+      "type": "chaqueta",
+      "price": 150000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#151515",
+          "image": "/img/conjunto-franjas-negro.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Negro|S": 1,
+        "Negro|M": 1,
+        "Negro|L": 1,
+        "Negro|XL": 1
+      }
+    },
+    {
+      "name": "Conjunto Tech Zip",
+      "description": "Conjunto de sudadera con cierre, capucha y bolsillos laterales, más pants a juego. Parche del tejón en el pecho y en la pierna.",
+      "category": "Conjuntos",
+      "gender": "Unisex",
+      "type": "chaqueta",
+      "price": 150000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Azul acero",
+          "hex": "#3e6488",
+          "image": "/img/conjunto-zip-azul.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Azul acero|S": 1,
+        "Azul acero|M": 1,
+        "Azul acero|L": 1,
+        "Azul acero|XL": 1
+      }
+    },
+    {
+      "name": "Jogger Tejón Pizarra",
+      "description": "Jogger de felpa con pretina elástica, cordón, bolsillos laterales y puños en el tobillo. El tejón va bordado en la pierna.",
+      "category": "Pantalones",
+      "gender": "Unisex",
+      "type": "pantalon",
+      "price": 90000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Azul pizarra",
+          "hex": "#3a4a5c",
+          "image": "/img/jogger-marino-detalle.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Azul pizarra|S": 1,
+        "Azul pizarra|M": 1,
+        "Azul pizarra|L": 1,
+        "Azul pizarra|XL": 1
+      }
+    },
+    {
+      "name": "Pantalón Ancho Tejón Negro",
+      "description": "Pantalón de sudadera de pierna ancha y caída recta, con cintura elástica, cordón y bolsillos. El tejón va en la pierna.",
+      "category": "Pantalones",
+      "gender": "Unisex",
+      "type": "pantalon",
+      "price": 90000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Negro",
+          "hex": "#151515",
+          "image": "/img/pantalon-ancho-negro.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Negro|S": 1,
+        "Negro|M": 1,
+        "Negro|L": 1,
+        "Negro|XL": 1
+      }
+    },
+    {
+      "name": "Pantalón Ancho Tejón Gris",
+      "description": "Pantalón de sudadera de pierna ancha y caída recta, con cintura elástica, cordón y bolsillos. El tejón va en la pierna.",
+      "category": "Pantalones",
+      "gender": "Unisex",
+      "type": "pantalon",
+      "price": 90000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Gris jaspe",
+          "hex": "#a9adb5",
+          "image": "/img/pantalon-ancho-gris.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Gris jaspe|S": 1,
+        "Gris jaspe|M": 1,
+        "Gris jaspe|L": 1,
+        "Gris jaspe|XL": 1
+      }
+    },
+    {
+      "name": "Jogger Tejón Azul Noche",
+      "description": "Jogger de felpa con pretina elástica, cordón, bolsillos laterales y puños en el tobillo. El tejón va bordado en la pierna.",
+      "category": "Pantalones",
+      "gender": "Unisex",
+      "type": "pantalon",
+      "price": 90000,
+      "old_price": null,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "colors": [
+        {
+          "name": "Azul noche",
+          "hex": "#1f2833",
+          "image": "/img/jogger-marino.jpg"
+        }
+      ],
+      "image": "",
+      "material": "Algodón",
+      "care": "",
+      "featured": 1,
+      "gallery": [],
+      "variants": {
+        "Azul noche|S": 1,
+        "Azul noche|M": 1,
+        "Azul noche|L": 1,
+        "Azul noche|XL": 1
+      }
+    }
+  ]
+}
